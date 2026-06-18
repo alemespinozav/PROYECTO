@@ -1,0 +1,8 @@
+target/
+.git/
+.idea/
+wallet/
+*.iml
+
+# No subir ni copiar secretos innecesarios
+.env
